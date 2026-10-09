@@ -26,22 +26,28 @@
 
 <h1>Política de privacidad</h1>
 <p class="sub">Aplicación <strong>RyR</strong> — Ruedas y Repuestos GH S.A.S.<br>
-Última actualización: 9 de agosto de 2026</p>
+Última actualización: 9 de octubre de 2026</p>
 
 <h2>Quiénes somos</h2>
-<p>RyR es una aplicación de uso interno de <strong>Ruedas y Repuestos GH S.A.S.</strong>,
-taller de mantenimiento de vehículos de carga. La app no está abierta al público:
-solo pueden usarla las personas a quienes el administrador del taller les crea una
-cuenta. No existe registro libre.</p>
+<p>RyR es la aplicación de <strong>Ruedas y Repuestos GH S.A.S.</strong>, taller de
+mantenimiento de vehículos de carga. La usan dos tipos de personas:</p>
+<ul>
+  <li><strong>Empleados del taller</strong>, para registrar el trabajo hecho en cada vehículo.</li>
+  <li><strong>Dueños de vehículos y empresas transportadoras</strong> clientes del taller,
+  para consultar las órdenes de trabajo de sus propios vehículos.</li>
+</ul>
+<p>La app no está abierta al público: solo pueden usarla las personas a quienes el
+administrador del taller les crea una cuenta. No existe registro libre.</p>
 
 <h2>Qué datos tratamos</h2>
 <table>
   <tr><th>Dato</th><th>Para qué</th></tr>
-  <tr><td>Correo electrónico y nombre del usuario de la app</td><td>Autenticar el acceso e identificar quién creó o modificó cada registro.</td></tr>
+  <tr><td>Correo electrónico y nombre de quien usa la app (empleados y clientes con cuenta)</td><td>Autenticar el acceso, identificar quién creó o modificó cada registro y, en el caso de los clientes, mostrarles solo los documentos de sus vehículos.</td></tr>
   <tr><td>Nombre, identificación y teléfono de clientes del taller</td><td>Asociar cada trabajo con el cliente y su vehículo.</td></tr>
   <tr><td>Placa, marca, categoría y kilometraje de los vehículos</td><td>Llevar el historial de servicio de cada unidad.</td></tr>
   <tr><td>Nombre de conductores y de técnicos</td><td>Dejar constancia de quién entregó la unidad y quién ejecutó cada labor.</td></tr>
-  <tr><td>Fotos y videos de los trabajos</td><td>Servir de evidencia del estado del vehículo antes, durante y después del servicio.</td></tr>
+  <tr><td>Foto de cada vehículo y tráiler</td><td>Reconocer la unidad a simple vista en las listas y en su ficha.</td></tr>
+  <tr><td>Foto de la orden de trabajo en papel</td><td>Leer automáticamente las labores anotadas a mano. Esta foto no se guarda.</td></tr>
   <tr><td>Diagnósticos, labores y repuestos utilizados</td><td>Registrar el trabajo técnico realizado.</td></tr>
 </table>
 
@@ -56,11 +62,17 @@ datos y almacenamiento, que actúa como encargado del tratamiento. La comunicaci
 la app y el servidor viaja siempre cifrada con HTTPS.</p>
 
 <h2>Con quién los compartimos</h2>
-<p>Con nadie. No vendemos, alquilamos ni cedemos información a terceros. El único
-tercero que interviene es el proveedor de infraestructura mencionado arriba, y solo
-para prestarnos el servicio de almacenamiento.</p>
-<p>Los documentos que se entregan al cliente del taller contienen solo la información
-de su propio vehículo y del trabajo que se le hizo.</p>
+<p>No vendemos, alquilamos ni cedemos información a terceros. Solo intervienen dos
+proveedores, cada uno para prestarnos un servicio concreto:</p>
+<ul>
+  <li><strong>Supabase</strong>, que guarda los datos, como se explica arriba.</li>
+  <li><strong>Google (servicio Gemini)</strong>, que recibe la foto de una orden de
+  trabajo en papel cuando se escanea, únicamente para leer el texto que tiene. Ni la
+  app ni nuestro servidor guardan esa foto.</li>
+</ul>
+<p>Los clientes del taller con cuenta en la app ven únicamente las órdenes de trabajo
+de sus propios vehículos. Nunca ven los datos de otros clientes ni la información
+interna del taller.</p>
 
 <h2>Cuánto tiempo los conservamos</h2>
 <p>Los registros de servicio se conservan mientras sean necesarios para responder por
@@ -69,10 +81,12 @@ conservan una copia congelada de los datos del cliente y del vehículo tal como 
 el día del servicio, porque son la constancia de lo que ocurrió ese día.</p>
 
 <h2>Cámara y fotos</h2>
-<p>La app pide acceso a la cámara para tomar fotografías de los vehículos y de las
-órdenes en papel. Esas imágenes se usan como evidencia del trabajo y no se emplean
-para ninguna otra finalidad. Puedes revocar el permiso en cualquier momento desde
-Ajustes de iOS.</p>
+<p>La app pide acceso a la cámara para dos cosas: tomar la foto de cada vehículo y
+tráiler, y escanear la orden de trabajo en papel para leer las labores anotadas. La
+foto de la unidad también se puede escoger de la galería; en ese caso la app solo
+recibe la imagen elegida, no el resto de la galería. Las imágenes no se emplean para
+ninguna otra finalidad. Puedes revocar el permiso en cualquier momento desde Ajustes
+de iOS.</p>
 
 <h2>Tus derechos</h2>
 <p>De acuerdo con la Ley 1581 de 2012 de Colombia y su Decreto 1377 de 2013, cualquier
@@ -83,7 +97,7 @@ cuando no exista un deber legal o contractual de conservarlos.</p>
 <p>Para ejercer cualquiera de estos derechos, escríbenos al correo de contacto.</p>
 
 <h2>Menores de edad</h2>
-<p>La app es una herramienta de trabajo y no está dirigida a menores de edad. No
+<p>La app es una herramienta de trabajo para el taller y sus clientes, y no está dirigida a menores de edad. No
 recogemos datos de menores de forma consciente.</p>
 
 <h2>Cambios en esta política</h2>
